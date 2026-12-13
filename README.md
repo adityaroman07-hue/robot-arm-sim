@@ -23,9 +23,9 @@ Manual industrial operations are time-consuming, labor-intensive, and prone to h
 - Packaging industries
 
 ## 🛠️ Technologies Used
-- Add your programming language here.
-- Add your simulation software here.
-- Add hardware components if applicable.
+- Python
+- AutoCad
+- Rpi5, Arduino UNO , Servo Motors and drivers 
 
 ## 🚀 Project Features
 - Robotic arm movement simulation.
